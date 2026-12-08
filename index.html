@@ -2,16 +2,31 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Страница для публикации через GitHub Pages">
-    <title>Страница для публикации</title>
+    <title>Галерея артефактов</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+    <script defer src="script.js"></script>
 </head>
 <body>
-    <h1 class="forH1">Страница для публикации</h1>
-    <p>Через GitHub</p>
-    <button id="btn">Кнопка</button>
-    <p id="result"></p>
+    <button id="theme-btn">Тема</button>
+    <h1>Галерея артефактов</h1>
+    <p id="counter">Артефактов: 0</p>
+    <div id="banner"></div>
+    <div class="add-form">
+        <input id="artifact-title" placeholder="Название">
+        <input id="artifact-category" placeholder="Категория">
+        <input id="artifact-image" placeholder="URL изображения">
+        <button id="add-btn">Добавить артефакт</button>
+    </div>
+    <input id="search-input" placeholder="Поиск по категории">
+    <div id="tabs"></div>
+    <div id="gallery"></div>
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span id="modal-close">×</span>
+            <img id="modal-img">
+            <h2 id="modal-title"></h2>
+            <p id="modal-category"></p>
+        </div>
+    </div>
 </body>
 </html>
